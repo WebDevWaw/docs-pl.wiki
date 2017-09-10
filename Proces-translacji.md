@@ -5,16 +5,5 @@ Wraz z osiągnięciem 100% commit powinien przyjąć status `Do sprawdzenia`. Na
 Pliki skierowane do weryfikacji poddawane są ocenie osób zewnętrznych. Być może znajdą się uwagi merytoryczne, sugestie lepszego przekładu, lub doprecyzowania terminów. Sugestie powinny być zgłaszane w `Issues` pod danym plikiem.
 Dokument który prze pewien czas nie ma sugestii zmian uzyskuje status 'Gotowy 100%'
 
-> Translate part one (05%) ->
 
-Translate part two (50%) ->
-
-Translate part three (98%) ->
-
-Do sprawdzenia ->
-
-Do korekty ->
-
-Do weryfikacji ->
-
-Gotowy 100%
+`Translate part one (05%)` -> `Translate part two (50%)` -> `Translate part three (98%)` -> `Do sprawdzenia` -> `Do korekty` -> `Do weryfikacji` -> `Gotowy 100%`
