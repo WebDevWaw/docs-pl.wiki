@@ -8,7 +8,7 @@ Pozytywna weryfikacja skutkuje commitem ze statusem `**To correction**`. Na tym 
 
 Pozytywna weryfikacja skutkuje statusem `**To verify**`. Pliki skierowane do weryfikacji poddawane są ocenie osób zewnętrznych. Być może znajdą się uwagi merytoryczne, sugestie lepszego przekładu, lub doprecyzowania terminów. Sugestie powinny być zgłaszane w `Issues` pod danym plikiem.
 
-Dokument który przez pewien czas nie ma sugestii zmian uzyskuje status **'Ready 100%'**
+Dokument który przez pewien czas nie ma sugestii zmian uzyskuje status **`Ready 100%`**
 
 
 ***
