@@ -12,16 +12,18 @@ Dokument który przez pewien czas nie ma sugestii zmian uzyskuje status **`Ready
 
 ***
 
-`Translate part one (05%)`  
+Step 1: `Translate part one (05%)`  
 
-`Translate part two (50%)`
+Step 2: `Translate part two (50%)`
 
-`Translate part three (98%)`
+...
 
-`Do sprawdzenia`
+Step 9: `Translate part three (98%)`
 
-`Do korekty`
+Step 10: `To check` / Do sprawdzenia
 
-`Do weryfikacji`
+Step 11: `To correction` / Do korekty
 
--> `Gotowy 100%`
+Step 12: `To verify` / Do weryfikacji
+
+Step 13: `Ready 100%`
