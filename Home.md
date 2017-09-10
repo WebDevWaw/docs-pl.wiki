@@ -1,3 +1,5 @@
+## Proces translacji i oznaczenia progresu 
+
 Kolejne commity z tłumaczeniem poszczególnych plików powinny być oznaczane **`Translate part xxx (yy%)`**, gdze xxx oznacza kolejną partię, a yy% wyznacza przybliżony procent gotowości tłumaczenia danego dokumentu.   
 
 Wraz z osiągnięciem 100% commit powinien przyjąć status **`To check`**. Na tym etapie zawartość powinna zostać zweryfikowana czy tłumaczenie rzeczywiście jest kompletne. 
