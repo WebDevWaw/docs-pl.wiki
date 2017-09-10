@@ -10,8 +10,18 @@ Pozytywna weryfikacja skutkuje statusem **`To verify`**. Pliki skierowane do wer
 
 Dokument który przez pewien czas nie ma sugestii zmian uzyskuje status **`Ready 100%`**
 
-
 ***
 
+`Translate part one (05%)`  
 
-`Translate part one (05%)` -> `Translate part two (50%)` -> `Translate part three (98%)` -> `Do sprawdzenia` -> `Do korekty` -> `Do weryfikacji` -> `Gotowy 100%`
+`Translate part two (50%)`
+
+`Translate part three (98%)`
+
+`Do sprawdzenia`
+
+`Do korekty`
+
+`Do weryfikacji`
+
+-> `Gotowy 100%`
