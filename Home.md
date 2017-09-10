@@ -28,4 +28,6 @@ Krok 12: `To verify` / Do weryfikacji
 
 Krok 13: `Ready 100%`
 
+***
+
 Tłumaczenia są wykonywane przy pomocy [Dillinger](http://dillinger.io/)
