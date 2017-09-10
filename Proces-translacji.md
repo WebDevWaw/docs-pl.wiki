@@ -6,7 +6,7 @@ Wraz z osiągnięciem 100% commit powinien przyjąć status **`To check`**. Na t
 
 Pozytywna weryfikacja skutkuje commitem ze statusem **`To correction`**. Na tym etapie należy przepuścić zawartość przez autokorektę w celu wyciągnięcia literówek. Warto też przeczytać całość, by sprawdzić spójność terminów i ogólną zrozumiałość tłumaczenia. 
 
-Pozytywna weryfikacja skutkuje statusem **`To verify`**. Pliki skierowane do weryfikacji poddawane są ocenie osób zewnętrznych. Być może znajdą się uwagi merytoryczne, sugestie lepszego przekładu, lub doprecyzowania terminów. Sugestie powinny być zgłaszane w `Issues` pod danym plikiem.
+Pozytywna weryfikacja skutkuje statusem **`To verify`**. Pliki skierowane do weryfikacji poddawane są ocenie osób trzecich. Być może znajdą się uwagi merytoryczne, sugestie lepszego przekładu, lub doprecyzowanie terminów. Sugestie powinny być zgłaszane w sekcji **Issues** dla danego pliku.
 
 Dokument który przez pewien czas nie ma sugestii zmian uzyskuje status **`Ready 100%`**
 
