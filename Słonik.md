@@ -1,0 +1,1 @@
+**Closure**(s) - Domknięcie(a)  - _Domknięcie polega na stworzeniu jednej funkcji wewnątrz drugiej._
